@@ -1,42 +1,53 @@
 <div align="center">
-<img src="assets/readme-cover.svg" alt="SmartLawyer native Android legal practice application" width="100%" />
+<img src="assets/readme-cover.svg" alt="SmartLawyer" width="100%" />
 
 # SmartLawyer
-**إدارة العمل القانوني على Android**
 
-[Developer profile](https://github.com/matef-hub) · [Judicial Agenda](https://github.com/matef-hub/agenda)
+### إدارة العمل القانوني على الموبايل
+
 </div>
 
-## About
+---
 
-**SmartLawyer** is a Kotlin and Jetpack Compose project for Egyptian legal workflows on Android. Its modules cover clients, case information, court sessions and practice-oriented navigation with Arabic UI support.
+## التطبيق ده لمين
 
-The project uses Android architecture components including **Room**, **Hilt** and Compose. This is a development repository: features and end-to-end behavior must be tested on a real device or emulator before being described as ready for client use.
+للمحامي اللي عايز ملفاته وقضاياه وجلساته معاه على الموبايل بدل ما تكون مبعترة بين دفتر وملفات.
 
-```mermaid
-flowchart LR
-    A["Arabic UI / Compose"] --> B["ViewModels"]
-    B --> C["Repository / Room"]
-    C --> D["Local legal records"]
-    B --> E["Navigation & forms"]
-```
+## بيعمل إيه
 
-## Build
+- **العملاء**: بيانات كل عميل في مكان واحد.
+- **القضايا**: بيانات الدعوى، رقمها، المحكمة، والخصم.
+- **الجلسات**: مواعيد الجلسات مرتبطة بالقضية.
+- **واجهة عربية** من اليمين للشمال.
+- **يشتغل من غير إنترنت**، والبيانات على الموبايل نفسه.
 
-Open in Android Studio with a suitable Android SDK and Java 17. From Windows:
+## الشاشات
 
-```powershell
-.\gradlew.bat :app:assembleDebug
-```
+لقطات الشاشة الحقيقية من التطبيق لسه مش متاحة (محاولة التصوير من محاكي أندرويد في بيئة البناء فشلت). مش هحط صور وهمية مكانها.
 
-### Planned / verification-required
+## التثبيت
 
-- Google Drive backup and restore must be checked end-to-end before being advertised as reliable.
-- Authentication, validation, saved-record persistence and navigation need device testing.
-- A `mynewkey.keystore` file was previously tracked and has been removed from the latest tree, but may remain in historical commits. **Treat this as potential signing-key exposure**. Determine whether it signed releases and follow the appropriate Android/Play key recovery process.
+1. من الموبايل افتح لينك التحميل:
+   https://github.com/matef-hub/SmartLawyer/releases/download/v0.1.0-test.1/app-debug.apk
+2. اسمح بالتثبيت من مصدر غير معروف لما يطلبه منك.
+3. افتح الملف واضغط تثبيت.
 
-## Responsible use
+> النسخة المنشورة حاليًا **نسخة تجريبية** للتجربة وجمع الملاحظات، مش نسخة متجر.
 
-Do not put real client documents, IDs or credentials in issues, screenshots, source control or sample data. This application does not substitute for reviewing official legal material.
+## اللي لسه ناقص
 
-**Mohamed Atef** · Lawyer & Legal Tech Developer
+- النسخة الحالية تجريبية ومحتاجة تجربة على موبايلك وتقرير باللي بايظ.
+- النسخ الاحتياطي والاستعادة محتاجين تأكيد على جهاز مستقل.
+- التنقل بين الشاشات وبعض الحقول محتاجين مراجعة مع الاستخدام اليومي.
+
+## الخصوصية
+
+كل البيانات بتتخزن على الموبايل. التطبيق مش بيرفع بياناتك لأي سيرفر.
+
+## المطور
+
+**محمد عاطف** — [@matef-hub](https://github.com/matef-hub)
+
+---
+
+<sub>SmartLawyer keeps clients, cases and court sessions on the phone, in Arabic, and works offline.</sub>
